@@ -33,6 +33,12 @@ window.PVC = {
    "role": "Special Adviser to the Executive Governor of Kogi State on Road Safety Matters"
   },
   {
+   "name": "DR. JAMES ANAZA DURO JOSEPH",
+   "role": "Provost, Kogi State College of Nursing sciences Obangede, Kogi State.",
+   "img": "images/people/dr-james-anaza-duro-joseph.png",
+   "full": "images/people/dr-james-anaza-duro-joseph.png"
+  },
+  {
    "name": "Hon. Alex Godwin",
    "role": "Former SSA on Grassroot Sensitization to H.E. FGYB · CEO, GODDYDEBRA NIG. LTD."
   }
