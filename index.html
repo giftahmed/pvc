@@ -467,7 +467,7 @@ const familyTabs = [{
   id: 'all',
   label: 'All',
   groups: D.tabs.flatMap(t => t.groups.map(g => ({
-    title: g.title ? t.label + ' · ' + g.title : t.label,
+    title: g.title || t.label,
     people: g.people
   })))
 }, ...D.tabs];

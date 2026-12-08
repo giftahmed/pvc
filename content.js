@@ -245,12 +245,8 @@ window.PVC = {
    "label": "Leadership",
    "groups": [
     {
-     "title": null,
+    "title": "Leadership",
      "people": [
-      {
-       "name": "Min. Alabi Abel",
-       "role": "Convener, PVC"
-      },
       {
        "name": "Pst. Isaiah Alabi",
        "role": "Grand Patron, PVC"
@@ -262,6 +258,25 @@ window.PVC = {
       {
        "name": "Pst. Dr. Matthew Ahmed",
        "role": "Patron, PVC"
+      },
+     {
+      "name": "Min. Alabi Abel",
+      "role": "Convener, PVC"
+     }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "members",
+   "label": "PVCites",
+   "groups": [
+    {
+     "title": "PVCites Executives",
+     "people": [
+      {
+       "name": "Min. Alabi Abel",
+       "role": "Convener, PVC"
       },
       {
        "name": "Min. Courage Jimoh",
@@ -300,13 +315,7 @@ window.PVC = {
        "role": "Anniversary Chairman, PVC"
       }
      ]
-    }
-   ]
-  },
-  {
-   "id": "members",
-   "label": "Members",
-   "groups": [
+    },
     {
      "title": "PVCites",
      "people": [
